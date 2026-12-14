@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner.png" />
-    <img src="./assets/profile-banner.svg" alt="Toan Nguyen — Software Engineer building AI agent platforms, healthcare systems, and secure infrastructure" width="100%" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-stage.png" />
+    <img src="./assets/profile-stage.svg" alt="Toan Nguyen — Software Engineer building AI agent platforms, healthcare systems, and secure infrastructure" width="100%" />
   </picture>
 </p>
 
