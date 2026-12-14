@@ -1,11 +1,19 @@
 # Toan Nguyen
 
 <p align="center">
-  <strong>Software Engineer · AI Agent Platforms · Healthcare & Enterprise Systems</strong><br />
-  Building secure, resilient software that helps teams and AI agents deliver faster.
+  <img src="./assets/profile-banner.svg" alt="Toan Nguyen — Software Engineer building AI agent platforms, healthcare systems, and secure infrastructure" width="100%" />
 </p>
 
 <p align="center">
+  <code>AI AGENT PLATFORMS</code>
+  ·
+  <code>HEALTHCARE SYSTEMS</code>
+  ·
+  <code>SECURE INFRASTRUCTURE</code>
+</p>
+
+<p align="center">
+  Building secure, resilient software that helps teams and AI agents deliver faster.<br />
   <a href="https://www.linkedin.com/in/toan-nguyen-683709113/">LinkedIn</a>
   ·
   <a href="https://github.com/nt2311-vn">GitHub</a>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Toan Nguyen — Software Engineer</title>
+  <desc id="desc">A systems-inspired banner showing AI agents moving through routing, evaluation, and secure execution.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f" />
+      <stop offset="0.55" stop-color="#111827" />
+      <stop offset="1" stop-color="#172554" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" />
+      <stop offset="1" stop-color="#a78bfa" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22" />
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#67e8f9" />
+    </marker>
+    <style>
+      .signal { stroke-dasharray: 5 14; animation: signal-flow 3.6s linear infinite; }
+      .pulse { animation: pulse-node 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .packet { animation: packet-flow 4.6s ease-in-out infinite; }
+      @keyframes signal-flow { to { stroke-dashoffset: -76; } }
+      @keyframes pulse-node { 0%, 100% { opacity: .55; transform: scale(.82); } 50% { opacity: 1; transform: scale(1.18); } }
+      @keyframes packet-flow { 0% { opacity: 0; transform: translateX(0); } 12%, 82% { opacity: 1; } 100% { opacity: 0; transform: translateX(384px); } }
+      @media (prefers-reduced-motion: reduce) { .signal, .pulse, .packet { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#background)" />
+  <rect width="1200" height="320" rx="24" fill="url(#grid)" />
+  <circle cx="950" cy="150" r="260" fill="url(#glow)" />
+  <path d="M0 278 C240 230 380 310 610 270 S990 220 1200 260" fill="none" stroke="url(#accent)" stroke-opacity="0.18" stroke-width="2" />
+
+  <text x="68" y="76" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="4">TOAN NGUYEN</text>
+  <text x="68" y="132" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="42" font-weight="700" letter-spacing="1">SOFTWARE ENGINEER</text>
+  <text x="70" y="172" fill="#cbd5e1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">AI agent platforms · healthcare systems · secure infrastructure</text>
+  <rect x="70" y="205" width="420" height="2" fill="url(#accent)" />
+  <text x="70" y="246" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2">GO  /  RUST  /  TYPESCRIPT  /  ZIG</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" text-anchor="middle">
+    <path class="signal" d="M700 150 H772" fill="none" stroke="#67e8f9" stroke-opacity="0.7" stroke-width="2" marker-end="url(#arrow)" />
+    <path class="signal" d="M858 150 H930" fill="none" stroke="#67e8f9" stroke-opacity="0.7" stroke-width="2" marker-end="url(#arrow)" />
+    <path class="signal" d="M1016 150 H1084" fill="none" stroke="#67e8f9" stroke-opacity="0.7" stroke-width="2" marker-end="url(#arrow)" />
+
+    <rect x="596" y="112" width="104" height="76" rx="14" fill="#0f2538" stroke="#22d3ee" stroke-opacity="0.8" />
+    <text x="648" y="144" fill="#f8fafc" font-size="13">AI AGENTS</text>
+    <text x="648" y="166" fill="#67e8f9" font-size="11">TOOLS + RAG</text>
+
+    <rect x="772" y="112" width="86" height="76" rx="14" fill="#151d3d" stroke="#818cf8" stroke-opacity="0.85" />
+    <text x="815" y="144" fill="#f8fafc" font-size="13">ROUTE</text>
+    <text x="815" y="166" fill="#c4b5fd" font-size="11">HARNESS</text>
+
+    <rect x="930" y="112" width="86" height="76" rx="14" fill="#151d3d" stroke="#a78bfa" stroke-opacity="0.85" />
+    <text x="973" y="144" fill="#f8fafc" font-size="13">EVAL</text>
+    <text x="973" y="166" fill="#c4b5fd" font-size="11">RECOVER</text>
+
+    <rect x="1084" y="112" width="100" height="76" rx="14" fill="#102c2c" stroke="#34d399" stroke-opacity="0.85" />
+    <text x="1134" y="144" fill="#f8fafc" font-size="13">SAFE RUN</text>
+    <text x="1134" y="166" fill="#6ee7b7" font-size="11">SANDBOX</text>
+  </g>
+
+  <circle class="pulse" cx="596" cy="150" r="5" fill="#67e8f9" />
+  <circle class="pulse" cx="1184" cy="150" r="5" fill="#34d399" />
+  <circle class="packet" cx="700" cy="150" r="4" fill="#f8fafc" />
+</svg>
