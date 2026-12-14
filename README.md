@@ -1,7 +1,10 @@
 # Toan Nguyen
 
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Toan Nguyen — Software Engineer building AI agent platforms, healthcare systems, and secure infrastructure" width="100%" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner.png" />
+    <img src="./assets/profile-banner.svg" alt="Toan Nguyen — Software Engineer building AI agent platforms, healthcare systems, and secure infrastructure" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
