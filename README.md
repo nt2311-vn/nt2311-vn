@@ -31,8 +31,8 @@ My work sits at the intersection of product engineering and platform design:
   resource, security, and recovery boundaries.
 - Audit large enterprise systems for integration, cybersecurity, integrity, and
   risk issues, then turn findings into actionable architecture improvements.
-- Support ERP capabilities across departments including operations, orders,
-  inventory, finance, billing, reporting, and system integrations.
+- Build and support full-stack ERP platforms across departments including
+  operations, orders, inventory, finance, billing, reporting, and integrations.
 
 ## AI as engineering leverage
 
@@ -60,7 +60,7 @@ judgment.
 | **Distributed systems** | Go and Rust services, TypeScript applications, BFF/API composition, event-driven integration, durable workers, retries, reconciliation, and failure recovery. |
 | **Secure execution** | WASI and microVM isolation, ephemeral environments, resource limits, auditability, and explicit trust boundaries for agent workloads. |
 | **Secure communications** | Messaging designs where a server compromise alone is insufficient to recover client content, supported by careful key lifecycle and endpoint security. |
-| **Enterprise and ERP systems** | Modular support for multiple departments, business workflows, data movement, controls, reconciliation, reporting, and integrations. |
+| **Full-stack ERP platforms** | Modular support for multiple departments, business workflows, data movement, controls, reconciliation, reporting, and integrations. |
 
 ## Selected work
 
