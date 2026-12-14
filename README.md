@@ -17,8 +17,6 @@
   <a href="https://www.linkedin.com/in/toan-nguyen-683709113/">LinkedIn</a>
   ·
   <a href="https://github.com/nt2311-vn">GitHub</a>
-  ·
-  <a href="https://github.com/nt2311-vn?tab=repositories">Projects</a>
 </p>
 
 ## About
@@ -66,42 +64,30 @@ The goal is reliable leverage: shorter feedback loops, better coverage, and
 faster delivery without weakening security, accountability, or engineering
 judgment.
 
-## What I build
+## Professional focus
 
-| Area | Focus |
-| --- | --- |
-| **AI-agent platforms** | Orchestration, tool execution, provider routing, RAG, memory, evaluations, artifacts, live logs, cancellation, and durable job state. |
-| **Healthcare platforms** | Reliable workflows for test ordering, record tracking, health tracking, and digital transformation across consumer, business, and corporate services. |
-| **Distributed systems** | Go and Rust services, TypeScript applications, BFF/API composition, event-driven integration, durable workers, retries, reconciliation, and failure recovery. |
-| **Secure execution** | WASI and microVM isolation, ephemeral environments, resource limits, auditability, and explicit trust boundaries for agent workloads. |
-| **Secure communications** | Messaging designs where a server compromise alone is insufficient to recover client content, supported by careful key lifecycle and endpoint security. |
-| **Full-stack ERP platforms** | Modular support for multiple departments, business workflows, data movement, controls, reconciliation, reporting, and integrations. |
-
-## Selected work
-
-- **[clawbox](https://github.com/nt2311-vn/clawbox)** · `Rust` · `Leptos` ·
-  `Axum` · `PostgreSQL` · `Redis` — Agent execution control plane with
-  sandboxed jobs, durable workers, DAG workflows, scheduling, cancellation,
-  artifacts, and live logs.
-- **[neosandbox](https://github.com/nt2311-vn/neosandbox)** · `Zig` · `Rust` ·
-  `KVM` · `WASI` · `vsock` — Tiered sandbox runtime combining fast WASI
-  execution with stronger Linux microVM isolation.
-- **RAMQ** · `Zig` · Linux daemon — Resource-aware command execution for agent
-  workflows with literal argument handling, separate output streams, exit-status
-  fidelity, bounded retry, and ownership tracking.
-- **Sentinel platform** · `Rust` · `Axum` · `SQLx` · `Leptos` · `Tauri` —
-  Modular security platform organized around Device, Threat, and Incident
-  domains with tenant-aware contracts, BFF composition, and recovery-aware
-  integration.
-- **[onnx-inference](https://github.com/nt2311-vn/onnx-inference)** · `Rust` ·
-  `ONNX Runtime` — HTTP inference service for embeddings, classification, and
-  named-entity recognition.
-- **[llm-gateway](https://github.com/nt2311-vn/llm-gateway)** · `Go` · `chi` ·
-  `zap` — Lightweight LLM gateway with provider routing, rate limiting, and
-  structured logging.
-- **[go-langchain-rag](https://github.com/nt2311-vn/go-langchain-rag)** · `Go` ·
-  `LangChain` · `Qdrant` — Document ingestion, embeddings, vector search, and
-  conversational retrieval.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · AI-agent platforms</h3>
+      <p>Multi-agent orchestration, ADKs, retrieval, routing, instruction skills, harnesses, evaluations, durable workers, artifacts, and secure tool execution.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · Healthcare platforms</h3>
+      <p>Full-stack systems serving millions of users in Vietnam across B2C, B2B, and corporate services, including test ordering, records, health tracking, and digital transformation.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · Secure infrastructure</h3>
+      <p>Isolated ephemeral sandboxes, WASI and microVM execution, resource controls, auditability, zero-knowledge-oriented messaging, and defense in depth.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Enterprise platforms</h3>
+      <p>Go and Rust services, TypeScript applications, BFFs, Domain-Driven Design, platform audits, and full-stack ERP platforms supporting multiple departments and integrations.</p>
+    </td>
+  </tr>
+</table>
 
 ## Engineering approach
 
@@ -138,5 +124,5 @@ healthcare systems, and secure distributed infrastructure.
 <p>
   <a href="https://www.linkedin.com/in/toan-nguyen-683709113/">Connect on LinkedIn</a>
   ·
-  <a href="https://github.com/nt2311-vn?tab=repositories">Explore my repositories</a>
+  <a href="https://github.com/nt2311-vn">Visit my GitHub profile</a>
 </p>
