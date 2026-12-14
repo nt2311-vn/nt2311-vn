@@ -64,6 +64,55 @@
     <marker id="arrow-orange" viewBox="0 0 18 18" refX="15" refY="9" markerWidth="18" markerHeight="18" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M3 2L15 9 3 16" fill="none" stroke="#ffb773" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" />
     </marker>
+    <g id="logo-typescript">
+      <rect width="56" height="56" rx="6" fill="#3178c6" />
+      <text x="7" y="42" font-size="30" font-weight="800" fill="#ffffff" class="mono">TS</text>
+    </g>
+    <g id="logo-rust">
+      <circle cx="28" cy="28" r="26" fill="#dea584" />
+      <path d="M14 20h28M17 16v25M39 16v25M14 38h28" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.9" />
+      <text x="20" y="35" font-size="18" font-weight="800" fill="#ffffff">R</text>
+    </g>
+    <g id="logo-zig">
+      <path d="M5 8h42L35 23h12L28 48H5l13-17H5l13-16H5Z" fill="#f7a41d" />
+    </g>
+    <g id="logo-next">
+      <rect width="56" height="56" rx="6" fill="#050505" />
+      <text x="11" y="41" font-size="32" font-weight="700" fill="#ffffff">N</text>
+      <path d="M30 28l18 18" stroke="#ffffff" stroke-width="3" opacity="0.8" />
+    </g>
+    <g id="logo-go">
+      <rect width="56" height="56" rx="6" fill="#00add8" />
+      <text x="9" y="39" font-size="25" font-weight="800" fill="#ffffff" class="mono">Go</text>
+    </g>
+    <g id="logo-java">
+      <circle cx="28" cy="28" r="26" fill="#ec2025" />
+      <path d="M28 12c8 7-5 10 2 15 6 5-2 9-5 12 11-3 17-10 11-16-3-3-8-5-8-11Z" fill="#ffffff" />
+      <path d="M15 42h27" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+    </g>
+    <g id="logo-python">
+      <path d="M28 5c-12 0-11 7-11 7v8h19v4H13c-7 0-8 8-8 8v8c0 0 0 8 11 8h7v-5h-7c-4 0-4-3-4-3v-7c0-3 3-4 3-4h22v-8c0-5-5-8-9-8Z" fill="#3776ab" />
+      <path d="M28 51c12 0 11-7 11-7v-8H20v-4h23c7 0 8-8 8-8v-8c0 0 0-8-11-8h-7v5h7c4 0 4 3 4 3v7c0 3-3 4-3 4H19v8c0 5 5 8 9 8Z" fill="#ffd343" />
+      <circle cx="24" cy="14" r="2" fill="#ffffff" /><circle cx="32" cy="42" r="2" fill="#3776ab" />
+    </g>
+    <g id="logo-kubernetes">
+      <path d="M28 2 51 15v26L28 54 5 41V15Z" fill="#326ce5" />
+      <path d="M28 13v30M15 21l26 14M15 35l26-14" stroke="#ffffff" stroke-width="3" opacity="0.9" />
+      <circle cx="28" cy="28" r="7" fill="#326ce5" stroke="#ffffff" stroke-width="3" />
+    </g>
+    <g id="logo-argo">
+      <circle cx="28" cy="28" r="26" fill="#ef7b4d" />
+      <path d="M16 39 28 13l12 26M21 31h14" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="logo-grafana">
+      <circle cx="28" cy="28" r="26" fill="#f46800" />
+      <path d="M14 31c4-10 24-12 29-2M18 38c4-7 18-8 23-2M23 22c3-4 9-5 13-2" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+    </g>
+    <g id="logo-postgres">
+      <circle cx="28" cy="28" r="26" fill="#336791" />
+      <path d="M17 38c-4-8-2-19 4-23 5-3 14-2 18 3 4 6 1 13-2 18-2 3-3 7-7 7-4 0-3-5-5-6-3-1-6 3-8 1Z" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" />
+      <circle cx="26" cy="25" r="2" fill="#ffffff" /><circle cx="36" cy="24" r="2" fill="#ffffff" />
+    </g>
     <g id="card-shape" filter="url(#card-shadow)">
       <rect y="15" width="365" height="120" rx="20" fill="#000000" opacity="0.2" />
       <rect y="9" width="365" height="120" rx="20" fill="#0a1527" stroke="currentColor" stroke-opacity="0.45" />
@@ -121,74 +170,70 @@
   <path id="domain-route" d="M800 309V409" stroke="#60e1bf" stroke-width="3" fill="none" marker-end="url(#arrow-green)" />
   <text x="912" y="365" class="edge-label" text-anchor="middle" font-size="18" font-weight="600" fill="#60e1bf">DOMAIN CONTRACTS</text>
   <path id="integration-route" d="M982 469H1175" stroke="#ffb773" stroke-width="3" fill="none" stroke-dasharray="10 9" marker-end="url(#arrow-orange)" />
-  <text x="1078" y="449" class="edge-label" text-anchor="middle" font-size="18" font-weight="600" fill="#ffb773">EVENTS / INTEGRATIONS</text>
+  <text x="1078" y="449" class="edge-label" text-anchor="middle" font-size="18" font-weight="600" fill="#ffb773">EVENTS / DATA</text>
   <path id="worker-route" d="M800 538V638" stroke="#ffb773" stroke-width="3" fill="none" marker-end="url(#arrow-orange)" />
   <text x="912" y="594" class="edge-label" text-anchor="middle" font-size="18" font-weight="600" fill="#ffb773">DURABLE WORK</text>
 
   <g transform="translate(60 180)" data-card="agents">
     <use href="#card-shape-blue" />
-    <circle cx="47" cy="69" r="29" fill="#0e223a" stroke="#83bfff" stroke-width="2" />
-    <path d="M34 69h26M47 56v26M38 60l18 18M56 60 38 78" stroke="#83bfff" stroke-width="3" stroke-linecap="round" />
-    <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">AI agents</text>
-    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">RAG · tools · evaluations</text>
+    <use href="#logo-typescript" x="19" y="41" width="56" height="56" />
+    <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">AI agent platform</text>
+    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">TypeScript · RAG · tools</text>
   </g>
   <g transform="translate(617 180)" data-card="control-plane">
     <use href="#card-shape-purple" />
-    <circle cx="47" cy="69" r="29" fill="#231f4b" stroke="#c4a4ff" stroke-width="2" />
-    <path d="M31 70h32M47 54v32M37 61h20M37 77h20" stroke="#c4a4ff" stroke-width="3" stroke-linecap="round" />
+    <use href="#logo-go" x="19" y="41" width="56" height="56" />
     <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">Control plane</text>
-    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">routing · harness · memory</text>
+    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">Go · routing · harness</text>
   </g>
   <g transform="translate(1175 180)" data-card="sandbox">
     <use href="#card-shape-green" />
-    <circle cx="47" cy="69" r="29" fill="#103c35" stroke="#60e1bf" stroke-width="2" />
-    <path d="M34 63h26v18H34zM40 63v-6h14v6M43 71h8" fill="none" stroke="#60e1bf" stroke-width="3" stroke-linejoin="round" />
-    <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">Secure sandbox</text>
-    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">WASI · microVM · ephemeral</text>
+    <use href="#logo-rust" x="15" y="41" width="48" height="48" />
+    <use href="#logo-zig" x="65" y="43" width="48" height="44" />
+    <text x="126" y="57" font-size="27" font-weight="680" fill="#f1f6ff">Secure execution</text>
+    <text x="126" y="89" font-size="20" font-weight="500" fill="#b5c8e2">Rust · Zig · WASI</text>
   </g>
 
   <g transform="translate(60 409)" data-card="healthcare">
     <use href="#card-shape-green" />
-    <circle cx="47" cy="69" r="29" fill="#103c35" stroke="#60e1bf" stroke-width="2" />
-    <path d="M47 86V52M30 69h34M36 58l22 22M58 58 36 80" stroke="#60e1bf" stroke-width="3" stroke-linecap="round" />
+    <use href="#logo-typescript" x="19" y="41" width="56" height="56" />
     <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">Healthcare platform</text>
-    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">B2C · B2B · corporate</text>
+    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">TypeScript · B2C · B2B</text>
   </g>
   <g transform="translate(617 409)" data-card="apis">
     <use href="#card-shape-blue" />
-    <circle cx="47" cy="69" r="29" fill="#0e223a" stroke="#83bfff" stroke-width="2" />
-    <path d="M33 60h28v18H33zM39 55h16M39 83h16M47 60v18" fill="none" stroke="#83bfff" stroke-width="3" stroke-linecap="round" />
-    <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">BFF + domain APIs</text>
-    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">Go · Rust · TypeScript</text>
+    <use href="#logo-next" x="15" y="41" width="48" height="48" />
+    <use href="#logo-go" x="67" y="41" width="48" height="48" />
+    <text x="126" y="57" font-size="27" font-weight="680" fill="#f1f6ff">BFF + APIs</text>
+    <text x="126" y="89" font-size="20" font-weight="500" fill="#b5c8e2">Next.js · Go · contracts</text>
   </g>
   <g transform="translate(1175 409)" data-card="erp">
     <use href="#card-shape-orange" />
-    <circle cx="47" cy="69" r="29" fill="#3c2a20" stroke="#ffb773" stroke-width="2" />
-    <path d="M34 58h26v23H34zM34 66h26M42 58v23M52 58v23" fill="none" stroke="#ffb773" stroke-width="3" />
-    <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">ERP + integrations</text>
-    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">orders · finance · operations</text>
+    <use href="#logo-java" x="19" y="41" width="56" height="56" />
+    <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">ERP platform</text>
+    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">Java · integrations · workflows</text>
   </g>
 
   <g transform="translate(60 638)" data-card="observability">
     <use href="#card-shape-purple" />
-    <circle cx="47" cy="69" r="29" fill="#231f4b" stroke="#c4a4ff" stroke-width="2" />
-    <path d="M32 76c6-17 11 10 17-7s11 10 18-8" fill="none" stroke="#c4a4ff" stroke-width="3" stroke-linecap="round" />
-    <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">Platform integrity</text>
-    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">audit · risk · recovery</text>
+    <use href="#logo-kubernetes" x="11" y="41" width="42" height="42" />
+    <use href="#logo-argo" x="55" y="41" width="42" height="42" />
+    <use href="#logo-grafana" x="99" y="41" width="42" height="42" />
+    <text x="152" y="57" font-size="23" font-weight="680" fill="#f1f6ff">Platform integrity</text>
+    <text x="152" y="89" font-size="18" font-weight="500" fill="#b5c8e2">K8s · Argo · Grafana</text>
   </g>
   <g transform="translate(617 638)" data-card="workers">
     <use href="#card-shape-orange" />
-    <circle cx="47" cy="69" r="29" fill="#3c2a20" stroke="#ffb773" stroke-width="2" />
-    <path d="M34 59h26v20H34zM41 54h12M40 67h14M40 73h9" fill="none" stroke="#ffb773" stroke-width="3" stroke-linecap="round" />
-    <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">Durable workers</text>
-    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">leases · retries · reconciliation</text>
+    <use href="#logo-postgres" x="15" y="41" width="48" height="48" />
+    <use href="#logo-zig" x="67" y="43" width="48" height="44" />
+    <text x="126" y="57" font-size="27" font-weight="680" fill="#f1f6ff">Durable workers</text>
+    <text x="126" y="89" font-size="18" font-weight="500" fill="#b5c8e2">Postgres · Zig · retry</text>
   </g>
   <g transform="translate(1175 638)" data-card="delivery">
     <use href="#card-shape-blue" />
-    <circle cx="47" cy="69" r="29" fill="#0e223a" stroke="#83bfff" stroke-width="2" />
-    <path d="M34 76l9-10 7 6 12-17" fill="none" stroke="#83bfff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-    <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">AI-accelerated delivery</text>
-    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">design · build · verify</text>
+    <use href="#logo-python" x="19" y="41" width="56" height="56" />
+    <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">AI engineering</text>
+    <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">Python · design · verify</text>
   </g>
 
   <g class="motion" aria-hidden="true">
