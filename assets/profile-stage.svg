@@ -184,7 +184,7 @@
   </g>
   <g transform="translate(1175 409)" data-card="erp">
     <use href="#card-shape-orange" />
-    <use href="#logo-java" x="19" y="41" width="56" height="56" />
+    <use href="#logo-java" x="0" y="0" transform="translate(13 35) scale(1.2142857)" />
     <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">ERP platform</text>
     <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">Java · integrations · workflows</text>
   </g>
@@ -206,7 +206,7 @@
   </g>
   <g transform="translate(1175 638)" data-card="delivery">
     <use href="#card-shape-blue" />
-    <use href="#logo-python" x="19" y="41" width="56" height="56" />
+    <use href="#logo-python" x="0" y="0" transform="translate(9 41) scale(1.3928571)" />
     <text x="92" y="57" font-size="27" font-weight="680" fill="#f1f6ff">AI engineering</text>
     <text x="92" y="89" font-size="20" font-weight="500" fill="#b5c8e2">Python · design · verify</text>
   </g>
