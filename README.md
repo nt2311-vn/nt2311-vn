@@ -117,8 +117,6 @@ Runtime
 Linux Foundation ecosystem
 
 **AI platforms**  Anthropic Claude · Claude· LangChain · Context Engineering · Agentic Engineering · Agent Harness · Agent Evaluation · RAG ·
-agent orchestration · evaluation harnesses
-
 ## Connect
 
 I am interested in building dependable AI products, developer platforms,
