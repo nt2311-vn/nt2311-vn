@@ -5,7 +5,7 @@
 
 <h1 align="center">
   <a href="https://github.com/nt2311-vn">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=800&color=00ADD8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Toan+%F0%9F%91%8B;Backend+%2F+Systems+%2F+AI-Infra+engineer;Rust+%C2%B7+Zig+%C2%B7+Go+%C2%B7+TypeScript+%C2%B7+Python;Building+microVMs%2C+sandboxes%2C+Agents+and+LLM+pipelines" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=800&color=00ADD8&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Toan+%F0%9F%91%8B;Software+Engineer+%C2%B7+AI+Agent+Platforms;Go+%C2%B7+Rust+%C2%B7+Zig+%C2%B7+TypeScript;Building+sandboxes%2C+durable+workers+and+LLM+systems" alt="Typing intro" />
   </a>
 </h1>
 
@@ -15,18 +15,26 @@
   <img src="https://komarev.com/ghpvc/?username=nt2311-vn&style=for-the-badge&color=blueviolet&label=Profile+Views" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/toan-nguyen-683709113/">LinkedIn</a>
+  ·
+  <a href="https://github.com/nt2311-vn">GitHub</a>
+</p>
+
 ---
 
 ### 🧭 About
 
-I work across the stack but mostly live on the systems / backend side: agent
-sandboxes, microVMs, LLM gateways, RAG, and the boring-but-critical infra glue
-that keeps them running. I’m currently learning **Zig** and going deeper on
-**Rust** while shipping production Go.
+I am a **Software Engineer** focused on AI-agent platforms, systems software,
+backend services, and enterprise automation. I design modular systems with
+explicit domain ownership, typed contracts, durable workers, secure execution
+boundaries, and operational recovery. My strongest working languages are **Go**,
+**Rust**, **Zig**, and **TypeScript**.
 
-- 🧠  Currently exploring **microVM hypervisors**, **WASI runtimes**, and **on-device inference**.
-- 🛠️  Tooling-obsessed: `mise` for toolchains, `just` for task running, Neovim for everything else.
-- 🌏  Based in 🇻🇳 Vietnam · open to collaboration on Rust / Zig / Go infra projects.
+- 🧠  Building AI-agent orchestration, RAG, LLM gateways, WASI/microVM sandboxes, and durable workflow systems.
+- 🏗️  Applying Domain-Driven Design, modular architecture, BFF composition, event-driven integration, and failure-aware workers.
+- ☁️  Working across AWS, Anthropic Claude, OpenAI APIs, Linux, and the Linux Foundation open-source ecosystem.
+- 🌏  Based in 🇻🇳 Vietnam · open to collaboration on Go / Rust / Zig infrastructure and AI-platform engineering.
 
 ---
 
@@ -34,13 +42,29 @@ that keeps them running. I’m currently learning **Zig** and going deeper on
 
 | Project | Stack | What it does |
 | --- | --- | --- |
-| **[neotop](https://github.com/nt2311-vn/neotop)** | Rust · ratatui · crossterm · rustix · nvml-wrapper | Linux TUI process / VM monitor in the htop / btop lineage — per-core CPU spectrum, GPU (AMD + NVIDIA via NVML), container-aware process groups, microVM detection. Single ~1.2 MiB binary, no `unsafe`. |
-| **[tsqlx](https://github.com/nt2311-vn/tsqlx)** | Rust · ratatui · sqlx · tokio | Keyboard-first terminal DB client for Postgres + SQLite. Vim navigation, schema browser with ERD, paginated records, SQL editor, XDG config with `${ENV_VAR}` expansion, Catppuccin Mocha. |
-| **[neosandbox](https://github.com/nt2311-vn/neosandbox)** | Zig · gRPC · Linux namespaces | Lightweight microVM / sandbox runtime for agent code execution — engine, controld supervisor, protobuf control plane. |
-| **[clawbox](https://github.com/nt2311-vn/clawbox)** | Rust · multi-crate workspace · k8s · Helm | Containerized backend platform with migrations, compose + k8s deploys, justfile workflow. |
+| **[clawbox](https://github.com/nt2311-vn/clawbox)** | Rust · Leptos · Axum · PostgreSQL · Redis | AI-agent execution control plane with sandboxed jobs, durable Postgres-backed workers, DAG workflows, cron scheduling, cancellation, artifacts, and live WebSocket logs. |
+| **[neosandbox](https://github.com/nt2311-vn/neosandbox)** | Zig · Rust · KVM · WASI · vsock | Tiered agent sandbox runtime: fast WASI execution for constrained workloads and Linux microVM isolation for stronger boundaries, with a Rust control plane and Zig kernel-facing paths. |
+| **RAMQ** | Zig · daemon · resource ledger | Non-interactive command wrapper and daemon for agent workflows. Preserves literal argv, stdout/stderr, exit status, ownership, bounded retry, resource accounting, and explicit uncertainty handling. |
+| **Sentinel platform** | Rust · Axum · SQLx · Leptos · Tauri | Modular security platform organized around Device, Threat, and Incident bounded contexts, context-owned persistence, authenticated BFF composition, outbox/inbox recovery, and tenant-aware application contracts. |
+| **ERP / NetSuite automation** | SuiteScript 2.1 · JavaScript · SDF · Kafka | Domain-oriented ERP automation for orders, inventory, costing, billing, VAT, fulfillment, statements, and integrations, with thin entry points, typed JSDoc contracts, idempotent workers, and sandbox-gated deployment. |
 | **[onnx-inference](https://github.com/nt2311-vn/onnx-inference)** | Rust · ONNX Runtime | Production HTTP service for embeddings, classification and NER with batched ONNX inference. |
 | **[llm-gateway](https://github.com/nt2311-vn/llm-gateway)** | Go · chi · zap | Lightweight LLM gateway with rate-limiting, structured logging and provider routing. |
 | **[go-langchain-rag](https://github.com/nt2311-vn/go-langchain-rag)** | Go · langchaingo · Qdrant | End-to-end RAG: PDF ingestion, embeddings, vector search and chat over your docs. |
+
+### 🧱 Architecture focus
+
+- **AI-agent platforms:** orchestration, tool execution, provider routing, RAG,
+  artifacts, live logs, cancellation, and durable job state.
+- **Secure execution:** WASI and microVM tiers, Linux namespaces, KVM/vsock
+  control paths, resource limits, auditability, and explicit trust boundaries.
+- **Modular backend design:** Domain-Driven Design, bounded contexts, domain
+  ownership, application ports, context-owned persistence, and typed contracts.
+- **Web and BFF systems:** Go HTTP services, Rust/Axum APIs, Leptos SSR and
+  hydration, authenticated BFF composition, and clients that do not bypass the
+  platform authorization boundary.
+- **ERP and integration engineering:** event-driven payload lifecycles,
+  Map/Reduce and scheduled workers, idempotency, retries, reconciliation,
+  inventory/costing correctness, and narrow SDF deployment scopes.
 
 ---
 
@@ -90,6 +114,8 @@ that keeps them running. I’m currently learning **Zig** and going deeper on
   <img src="https://img.shields.io/badge/SonarQube-%234E9BCD.svg?style=for-the-badge&logo=sonarqube&logoColor=white" />
   <img src="https://img.shields.io/badge/gRPC-%23244c5a.svg?style=for-the-badge&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/Protobuf-%23A4373A.svg?style=for-the-badge&logo=protobuf&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux%20Foundation-%23003B5C.svg?style=for-the-badge&logo=linuxfoundation&logoColor=white" />
   <img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" />
   <img src="https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
@@ -103,6 +129,8 @@ that keeps them running. I’m currently learning **Zig** and going deeper on
   <img src="https://img.shields.io/badge/MLflow-%230194E2.svg?style=for-the-badge&logo=mlflow&logoColor=white" />
   <img src="https://img.shields.io/badge/HuggingFace-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/Claude-%23D97757.svg?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anthropic-%23D97757.svg?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-%23412991.svg?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCode-%23000000.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
   <img src="https://img.shields.io/badge/Windsurf-%2300B4D8.svg?style=for-the-badge&logo=windsurf&logoColor=white" />
   <img src="https://img.shields.io/badge/Cursor-%23000000.svg?style=for-the-badge&logo=cursor&logoColor=white" />
