@@ -37,15 +37,22 @@ My work sits at the intersection of product engineering and platform design:
 ## AI as engineering leverage
 
 I use AI to accelerate the complete software delivery loop—not just code
-generation:
+generation. Each stage remains reviewable and bounded by engineering controls:
 
-| Delivery stage | How AI helps | Engineering controls |
-| --- | --- | --- |
-| Understand | Explore requirements, summarize domain knowledge, and retrieve relevant context | Source traceability, explicit assumptions, human review |
-| Design | Compare architectures, identify boundaries, and draft contracts and workflows | Domain ownership, threat modeling, decision records |
-| Build | Generate implementation scaffolding, adapters, tests, and documentation | Typed interfaces, small changes, code review |
-| Verify | Create test cases, analyze failures, and evaluate agent behavior | Automated tests, evaluation gates, reproducible harnesses |
-| Operate | Investigate incidents, explain telemetry, and improve repetitive runbooks | Observability, least privilege, recovery paths |
+1. **Understand** — explore requirements, summarize domain knowledge, and
+   retrieve relevant context. *Control:* source traceability, explicit
+   assumptions, and human review.
+2. **Design** — compare architectures, identify boundaries, and draft contracts
+   and workflows. *Control:* domain ownership, threat modeling, and decision
+   records.
+3. **Build** — generate implementation scaffolding, adapters, tests, and
+   documentation. *Control:* typed interfaces, small changes, and code review.
+4. **Verify** — create test cases, analyze failures, and evaluate agent
+   behavior. *Control:* automated tests, evaluation gates, and reproducible
+   harnesses.
+5. **Operate** — investigate incidents, explain telemetry, and improve
+   repetitive runbooks. *Control:* observability, least privilege, and recovery
+   paths.
 
 The goal is reliable leverage: shorter feedback loops, better coverage, and
 faster delivery without weakening security, accountability, or engineering
@@ -64,15 +71,29 @@ judgment.
 
 ## Selected work
 
-| Project | Stack | Summary |
-| --- | --- | --- |
-| [clawbox](https://github.com/nt2311-vn/clawbox) | Rust · Leptos · Axum · PostgreSQL · Redis | Agent execution control plane with sandboxed jobs, durable workers, DAG workflows, scheduling, cancellation, artifacts, and live logs. |
-| [neosandbox](https://github.com/nt2311-vn/neosandbox) | Zig · Rust · KVM · WASI · vsock | Tiered sandbox runtime combining fast WASI execution with stronger Linux microVM isolation. |
-| **RAMQ** | Zig · Linux daemon | Resource-aware command execution for agent workflows with literal argument handling, separate output streams, exit-status fidelity, bounded retry, and ownership tracking. |
-| **Sentinel platform** | Rust · Axum · SQLx · Leptos · Tauri | Modular security platform organized around Device, Threat, and Incident domains with tenant-aware contracts, BFF composition, and recovery-aware integration. |
-| [onnx-inference](https://github.com/nt2311-vn/onnx-inference) | Rust · ONNX Runtime | HTTP inference service for embeddings, classification, and named-entity recognition. |
-| [llm-gateway](https://github.com/nt2311-vn/llm-gateway) | Go · chi · zap | Lightweight LLM gateway with provider routing, rate limiting, and structured logging. |
-| [go-langchain-rag](https://github.com/nt2311-vn/go-langchain-rag) | Go · LangChain · Qdrant | Document ingestion, embeddings, vector search, and conversational retrieval. |
+- **[clawbox](https://github.com/nt2311-vn/clawbox)** · `Rust` · `Leptos` ·
+  `Axum` · `PostgreSQL` · `Redis` — Agent execution control plane with
+  sandboxed jobs, durable workers, DAG workflows, scheduling, cancellation,
+  artifacts, and live logs.
+- **[neosandbox](https://github.com/nt2311-vn/neosandbox)** · `Zig` · `Rust` ·
+  `KVM` · `WASI` · `vsock` — Tiered sandbox runtime combining fast WASI
+  execution with stronger Linux microVM isolation.
+- **RAMQ** · `Zig` · Linux daemon — Resource-aware command execution for agent
+  workflows with literal argument handling, separate output streams, exit-status
+  fidelity, bounded retry, and ownership tracking.
+- **Sentinel platform** · `Rust` · `Axum` · `SQLx` · `Leptos` · `Tauri` —
+  Modular security platform organized around Device, Threat, and Incident
+  domains with tenant-aware contracts, BFF composition, and recovery-aware
+  integration.
+- **[onnx-inference](https://github.com/nt2311-vn/onnx-inference)** · `Rust` ·
+  `ONNX Runtime` — HTTP inference service for embeddings, classification, and
+  named-entity recognition.
+- **[llm-gateway](https://github.com/nt2311-vn/llm-gateway)** · `Go` · `chi` ·
+  `zap` — Lightweight LLM gateway with provider routing, rate limiting, and
+  structured logging.
+- **[go-langchain-rag](https://github.com/nt2311-vn/go-langchain-rag)** · `Go` ·
+  `LangChain` · `Qdrant` — Document ingestion, embeddings, vector search, and
+  conversational retrieval.
 
 ## Engineering approach
 
